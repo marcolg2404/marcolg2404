@@ -47,7 +47,7 @@
 ## 🏆 Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=marcolg2404&theme=onedark&no-frame=true&row=1&column=7" alt="GitHub trophies" />
+  <img src="https://gitcard-studio.creativecode.com.co/api/trophies?username=marcolg2404&theme=tokyonight&locale=en" alt="GitHub trophies" />
 </p>
 
 ---
@@ -71,10 +71,10 @@
 
 ---
 
-## 📈 Activity graph
+## 📈 Commit activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=marcolg2404&theme=tokyo-night&hide_border=true" alt="Activity graph" />
+  <img src="https://gitcard-studio.creativecode.com.co/api/commit-activity?username=marcolg2404&theme=tokyonight&locale=en" alt="Commit activity" />
 </p>
 
 ---
