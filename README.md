@@ -1,16 +1,85 @@
-### Hi there 👋
+<h1 align="center">Hi there, I'm Marco! 👋</h1>
 
-<!--
-**marcolg2404/marcolg2404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/marcolg2404">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+developer;Python+%26+Ruby+on+Rails+enthusiast;Always+learning+something+new;Building+things+with+code" alt="Typing SVG" />
+  </a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=marcolg2404&label=Profile+views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/marcolg2404?label=Followers&style=flat&logo=github" alt="Followers" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧑‍💻 About me
+
+- 🔭 I'm currently working on **a web application built with Django and Ruby on Rails**
+- 🌱 I'm learning **new patterns for building clean, scalable backends**
+- 👯 I'm looking to collaborate on **open source web projects**
+- 💬 Ask me about **Python, Ruby, Django, Rails and Docker**
+- ⚡ Fun fact: **I enjoy turning ideas into working software**
+
+---
+
+## 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,ruby,rails,js,html,css,docker,git,github,mysql,postgres&perline=6" alt="Tech stack" />
+</p>
+
+---
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=marcolg2404&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcolg2404&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=marcolg2404&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+</p>
+
+---
+
+## 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=marcolg2404&theme=onedark&no-frame=true&row=1&column=7" alt="GitHub trophies" />
+</p>
+
+---
+
+## 🚀 Featured projects
+
+| Project | Description | Tech |
+| ------- | ----------- | ---- |
+| [railsdockerizado](https://github.com/marcolg2404/railsdockerizado) | A dockerized Ruby on Rails project | `Ruby` `Rails` `Docker` |
+| [ApiReconocimientoVoz](https://github.com/marcolg2404/ApiReconocimientoVoz) | A Flask API for speech recognition, built for a parallel and distributed computing course | `Python` `Flask` |
+| [OSLforDogsBreeds](https://github.com/marcolg2404/OSLforDogsBreeds) | A one-shot learning project for dog breed identification | `Python` `Jupyter Notebook` |
+| [ProyectoParaleloN-1](https://github.com/marcolg2404/ProyectoParaleloN-1) | A parallel programming project for a parallel and distributed computing course | `C++` |
+
+---
+
+## 🌐 Connect with me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/marco-garrido-mes%C3%ADas-a02755183/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
+---
+
+## 📈 Activity graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=marcolg2404&theme=tokyo-night&hide_border=true" alt="Activity graph" />
+</p>
+
+---
+
+<p align="center">
+  <i>"Code is poetry."</i> ✨<br/>
+  Made with ❤️ by Marco
+</p>
