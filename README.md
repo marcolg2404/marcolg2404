@@ -15,7 +15,7 @@
 
 ## 🧑‍💻 About me
 
-- 🔭 I'm currently working on **a web application built with Django and Ruby on Rails**
+- 🔭 I'm currently a **Semi Senior Software Engineer at Buk**, building web applications with Ruby on Rails
 - 🌱 I'm learning **new patterns for building clean, scalable backends**
 - 👯 I'm looking to collaborate on **open source web projects**
 - 💬 Ask me about **Python, Ruby, Django, Rails and Docker**
@@ -26,8 +26,20 @@
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,ruby,rails,js,html,css,docker,git,github,mysql,postgres&perline=6" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,django,ruby,rails,js,vue,html,css,docker,git,github,mysql,postgres&perline=6" alt="Tech stack" />
 </p>
+
+---
+
+## 💼 Work experience
+
+| Period | Role | What I did |
+| ------ | ---- | ---------- |
+| 🟢 **Sep 2022 – Present** | **Software Engineer Level 2** · [Buk](https://www.linkedin.com/company/11206130/) <br/> _Santiago, Chile_ | Web development with Ruby on Rails for the Peru team |
+| ⚪ **May 2022 – Aug 2022** | **Software Engineer** · [Buk](https://www.linkedin.com/company/11206130/) <br/> _Santiago, Chile_ | Web development with Ruby and Ruby on Rails |
+| ⚪ **Nov 2020 – May 2022** | **Software Development Engineer** · Reservo <br/> _Santiago, Chile_ | Full-stack development with Django and Vue |
+| ⚪ **Sep 2020 – Nov 2020** | **Junior Developer** · Unholster <br/> _Santiago, Chile_ | ETL development with Apache Airflow |
+| ⚪ **Sep 2019 – Dec 2019** | **Intern** · Ripley Chile <br/> _Santiago, Chile_ | Web development with Django |
 
 ---
 
